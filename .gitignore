@@ -2,3 +2,7 @@
 .DS_Store
 Thumbs.db
 .vscode/
+
+# Large screenshots (ignore)
+v0-design-e-commerce-site.vercel.app_*.png
+v0-design-e-commerce-site.vercel.app_(Samsung Galaxy S20 Ultra).png
